@@ -33,6 +33,11 @@ Add your website screenshot here.
 ## 👨‍💻 Author
 Created with passion by [Your Name]
 
+## 📸 Website Preview
+
+<p align="center">
+  <img src="screenshot.png" alt="Aero Drift Shop Preview" width="100%">
+</p>
 ---
 
 ⭐ If you like this project, consider giving it a star!
